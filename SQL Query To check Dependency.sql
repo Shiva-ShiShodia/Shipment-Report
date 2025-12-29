@@ -10,3 +10,6 @@ SELECT
     referencing_entity_name,
     referencing_class_desc
 FROM sys.dm_sql_referencing_entities ('[dbo].[PeriodMaps]', 'OBJECT');
+
+
+---
